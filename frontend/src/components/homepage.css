@@ -1,0 +1,102 @@
+/* ================= LANDING ================= */
+.landing-section {
+  width: 100vw;
+  min-height: 700px;
+  background: var(--primary-gradient);
+  color: white;
+  padding: 4rem 2rem;
+}
+
+.landing-content {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HERO TEXT */
+.landing-content h1 {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.landing-content p {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* Cards Container */
+.cards-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* Individual Card */
+.event-card {
+  flex: 1;
+  max-width: 320px;
+  background: white;
+  color: var(--text-primary);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-family: var(--font-primary);
+  transition: var(--transition-normal);
+}
+
+.event-card h3 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.event-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-medium);
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.card-btn {
+  margin-top: 1rem;
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  transition: var(--transition-normal);
+}
+
+.card-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .event-card {
+    max-width: 90%;
+  }
+
+  .landing-content h1 {
+    font-size: 2.2rem;
+  }
+}
